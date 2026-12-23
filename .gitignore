@@ -1,0 +1,123 @@
+# ==========================================
+# NeuralOT-AI - Git Ignore
+# ==========================================
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+data/*.npy
+data/*.npz
+data/*.csv
+data/*.parquet
+data/*.pkl
+data/*.pickle
+
+# ==========================================
+# TRAINED MODELS
+# ==========================================
+
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.joblib
+models/*.pkl
+models/*.pickle
+models/*.safetensors
+
+# ==========================================
+# MLFLOW TRACKING
+# ==========================================
+
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlflow.db-journal
+
+# ==========================================
+# GENERATED VISUALIZATIONS
+# ==========================================
+
+visualizations/*.png
+visualizations/*.jpg
+visualizations/*.jpeg
+visualizations/*.pdf
+visualizations/*.svg
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ==========================================
+# BUILD FILES
+# ==========================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# COVERAGE REPORTS
+# ==========================================
+
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ==========================================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# KEEP IMPORTANT PROJECT FILES
+# ==========================================
+
+!README.md
+!research.md
+!requirements.txt
+!.gitignore
